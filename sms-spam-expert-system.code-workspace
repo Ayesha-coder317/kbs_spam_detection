@@ -1,0 +1,19 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "editor.fontSize": 14,
+        "editor.wordWrap": "on",
+        "files.defaultLanguage": "python"
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-python.python",
+            "ms-python.black-formatter",
+            "christian-kohler.path-intellisense"
+        ]
+    }
+}
